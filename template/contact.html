@@ -1,4 +1,51 @@
-<h2 data-lang="en">Contact</h2>
-<h2 data-lang="es">Contacto</h2>
-<p data-lang="en">Email: lides.sam@gmail.com</p>
-<p data-lang="es">Correo electrónico: lides.sam@gmail.com</p>
+
+<div class="contact-btn">
+    <img class="contact-icon" src="./assets/img/icon/contact-icons/email-icon-black.png" alt="Email">
+    Email:
+    <a href="mailto:lides.sam@gmail.com">lides.sam@gmail.com</a>
+</div>
+
+<div class="contact-btn">
+    <img class="contact-icon" src="./assets/img/icon/contact-icons/rep-gen-icon-black.png" alt="GitHub">
+    <a href="https://github.com/lidessam/" target="_blank" rel="noopener noreferrer">GitHub</a>
+</div>
+
+<div class="contact-btn">
+    <img class="contact-icon" src="./assets/img/icon/contact-icons/more-icon-black.png" alt="Itch.io">
+    <a href="https://lides.itch.io/" target="_blank" rel="noopener noreferrer">Itch.io</a>
+</div>
+
+<div class="contact-btn">
+    <img class="contact-icon" src="./assets/img/icon/contact-icons/callMsg-icon-black.png" alt="WhatsApp">
+    <a href="https://wa.me/5493462549255" target="_blank" rel="noopener noreferrer">+54 9 3462 549255</a>
+</div>
+
+<style>
+    .contact-btn {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 4px 2px;
+    }
+
+    .contact-btn a {
+        color: white;
+        text-decoration: none;
+        transition: color 0.2s ease;
+    }
+
+    .contact-btn a:hover {
+        color: chocolate;
+    }
+
+    .contact-icon {
+        width: 16px;
+        height: 16px;
+        object-fit: contain;
+        vertical-align: middle;
+    }
+
+    [data-lang] p {
+        font-size: 14px;
+    }
+</style>
